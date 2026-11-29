@@ -130,7 +130,7 @@ vasanth = {
 
 <p align="center">
   <a href="https://github.com/vasanth246810">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vasanth246810&background=000000&border=333333&stroke=333333&ring=D99B52&fire=D99B52&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D99B52&sideLabels=888888&dates=555555" alt="GitHub Streak" />
+    <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vasanth246810&theme=github_dark" alt="GitHub Profile Summary" />
   </a>
 </p>
 
@@ -150,7 +150,7 @@ vasanth = {
 <!-- Activity Graph -->
 <p align="center">
   <a href="https://github.com/vasanth246810">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vasanth246810&custom_title=Vasanth's%20Contribution%20Graph&bg_color=000000&color=EDEDED&line=D99B52&point=10B981&area_color=D99B52&title_color=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+    <img src="https://ghchart.rshah.org/D99B52/vasanth246810" alt="Contribution Chart" width="95%" />
   </a>
 </p>
 
