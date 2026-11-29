@@ -145,14 +145,15 @@ vasanth = {
   <img alt="Snake animation" src="https://raw.githubusercontent.com/vasanth246810/vasanth246810/output/github-snake-dark.svg" width="100%">
 </picture>
 
-<br>
-
-<!-- Activity Graph -->
-<p align="center">
-  <a href="https://github.com/vasanth246810">
-    <img src="https://ghchart.rshah.org/D99B52/vasanth246810" alt="Contribution Chart" width="95%" />
-  </a>
-</p>
+<details>
+  <summary><strong>📊 Show Contribution Calendar Grid</strong></summary>
+  <br>
+  <p align="center">
+    <a href="https://github.com/vasanth246810">
+      <img src="https://ghchart.rshah.org/D99B52/vasanth246810" alt="Contribution Chart" width="95%" />
+    </a>
+  </p>
+</details>
 
 <br>
 
